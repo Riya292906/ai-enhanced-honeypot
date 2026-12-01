@@ -100,6 +100,3 @@ Explore the platform's deployment, investigation, and reporting capabilities, an
 
 For development, use the Go version declared in [go.mod](go.mod), Git, and Make. Build with `make build`; run `make test.unit`, `go vet ./...`, and `make validate-all` before submitting runtime changes. The [development workflow](https://docs.beelzebub.ai/contributing/development) covers integration tests and their Docker dependencies.
 
-Thank you to [JetBrains](https://jb.gg/OpenSourceSupport) for supporting development with tools through its open-source support program.
-
-Licensed under the [GNU General Public License v3.0](LICENSE).
